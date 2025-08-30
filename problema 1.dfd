@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+80
+' buenos dias este programa te ayudara a calcular la distancia de las ciulades '
+4
+1
+55
+' por favor dijite el valor de la distanci en el mapa '
+5
+1
+1
+a
+6
+2
+1
+b
+2
+50
+1
+c
+5
+a*b/1
+4
+1
+62
+' la distancia real entre las dos ciuldades es de ' ,c, ' Km '
+1

@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+81
+' buenos dias este programa te ayudara para encontrar el aumento de un articulo '
+4
+1
+41
+' dijite el precio antiguo del articulo '
+5
+1
+1
+a
+4
+1
+36
+' dame el aumento en forma decimal '
+5
+1
+1
+b
+6
+2
+1
+c
+3
+a*b
+1
+d
+3
+a+c
+4
+1
+42
+' el nuevo valor de este articulo es ' , d
+1

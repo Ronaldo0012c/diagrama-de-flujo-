@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+71
+' buenos dias este programa te ayudara a hallar el area de un circulo '
+4
+1
+41
+' por favor dijite el radio del circulo '
+5
+1
+1
+a
+6
+2
+1
+p
+4
+3.14
+1
+b
+5
+p*a^2
+4
+1
+40
+' el area del circulo es de ' ,b, ' cm '
+1

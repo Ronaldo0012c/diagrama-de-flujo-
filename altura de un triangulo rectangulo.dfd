@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+89
+' buenos dias este programa te ayudara a encontrar la altura de un triangulo rectangulo '
+4
+1
+44
+' por favor dijite el volor de los catetos '
+5
+1
+3
+a,b
+6
+1
+1
+c
+15
+(a^2+b^2)^(1/2)
+4
+1
+43
+' la altura del tringulo rectangulo es ' ,c
+1
