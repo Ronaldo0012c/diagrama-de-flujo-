@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+64
+' buenas noches este programa te ayudara a promediar 3 numeros '
+4
+1
+54
+' por favor dijite los numeros que quieres promediar '
+5
+1
+5
+a,b,c
+6
+2
+4
+suma
+5
+a+b+c
+8
+promedio
+6
+suma/3
+4
+1
+28
+' el promedio es ' ,promedio
+1
